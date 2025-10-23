@@ -1,0 +1,171 @@
+/* GENERAL */
+body {
+    font-family: "Times New Roman", serif;
+    background-color: whitesmoke;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, black, gray);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 5px solid darkgray;
+}
+
+header h1::first-letter {
+    color: yellow;
+}
+
+header p {
+    color: lightgray;
+    font-style: italic;
+    margin-top: -5px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: dimgray;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* PROFILE */
+.profile {
+    width: 70%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: white;
+    border: 2px solid lightgray;
+    border-radius: 10px;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: 0 0 10px silver;
+}
+
+.profile img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 3px solid gray;
+    box-shadow: 2px 2px 8px lightgray;
+}
+
+.profile h2 {
+    color: black;
+    margin-top: 15px;
+}
+
+.profile p {
+    color: dimgray;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* BUTTON */
+.btn {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: gray;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* ABOUT, SKILLS, PROJECTS, CONTACT */
+.about, .skills, .projects, .contact {
+    width: 70%;
+    margin: 25px auto;
+    background-color: white;
+    border: 2px solid lightgray;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px silver;
+}
+
+.about h3, .skills h3, .projects h3, .contact h3 {
+    color: black;
+    text-decoration: underline;
+}
+
+.about p::first-line {
+    font-weight: bold;
+}
+
+/* SKILLS */
+.skills ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+.skills li {
+    margin-bottom: 8px;
+}
+
+.skills li:hover::marker {
+    color: blue;
+}
+
+/* PROJECTS */
+.project-item {
+    margin-bottom: 15px;
+    border: 1px solid gray;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.project-item:hover {
+    background-color: gainsboro;
+}
+
+/* CONTACT */
+.contact a {
+    color: black;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    color: blue;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 15px;
+    border-top: 5px solid darkgray;
+    font-size: 14px;
+}
